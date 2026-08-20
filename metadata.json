@@ -1,0 +1,6 @@
+{
+  "name": "FreshCart Grocery",
+  "description": "Full-stack grocery e-commerce web application with user accounts, social login, categorized grocery catalog, smart search, cart, Stripe checkout, order history with live delivery tracking, and AI recipe assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
